@@ -325,8 +325,8 @@ In terminal mode:
 You can run shell commands directly:
 
 ```text
-:!npm run build      - Run npm build
-:!npm run dev        - Run dev server
+:!bun run build      - Run bun build
+:!bun run dev        - Run dev server
 ```
 
 ## Search and Replace
@@ -438,16 +438,16 @@ Space + c + f    - Format code
 From Neovim:
 
 ```text
-:!npm run build      - Build TypeScript
-:!npm run dev        - Build and run
-:!npm run watch      - Watch mode
+:!bun run build      - Build TypeScript
+:!bun run dev        - Build and run
+:!bun run watch      - Watch mode
 ```
 
 Or use the integrated terminal:
 
 ```text
 Space + f + t        - Open terminal
-npm run dev          - Run your commands
+bun run dev          - Run your commands
 ```
 
 ## Quick Reference
@@ -538,7 +538,7 @@ LazyVim can auto-format on save. Check your options!
 ### Exercise 5: Terminal Integration
 
 1. Press `Space + f + t` to open terminal
-2. Run `npm run build`
+2. Run `bun run build`
 3. See the output
 4. Close with `exit`
 

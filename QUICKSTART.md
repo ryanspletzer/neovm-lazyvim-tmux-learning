@@ -19,13 +19,13 @@ If any are missing, install them first!
 
 ```bash
 cd neovm-lazyvim-tmux-learning
-npm install
+bun install
 ```
 
 ### Step 2: Test TypeScript Project (30 seconds)
 
 ```bash
-npm run dev
+bun run dev
 ```
 
 You should see:
@@ -80,7 +80,7 @@ nvim src/index.ts
 
 # Right pane: Run watch mode
 # Navigate to right pane: Alt+Right
-npm run watch
+bun run watch
 
 # Now edit on the left, see builds on the right!
 ```
@@ -91,8 +91,8 @@ Complete these to verify everything works:
 
 ### ✅ TypeScript
 
-- [ ] Run `npm run build`
-- [ ] Run `npm run dev`
+- [ ] Run `bun run build`
+- [ ] Run `bun run dev`
 - [ ] Edit `src/index.ts` and change "Developer" to your name
 - [ ] Run again to see your changes
 
@@ -167,7 +167,7 @@ nvim src/index.ts
 
 # Top right: Development server
 Ctrl+a then l     # Navigate to right
-npm run watch
+bun run watch
 
 # Bottom right: Git/commands
 Ctrl+a then j     # Navigate down
@@ -239,8 +239,8 @@ Space + l          # Open plugin manager
 node --version    # Should be v18+
 
 # Reinstall dependencies
-rm -rf node_modules package-lock.json
-npm install
+rm -rf node_modules bun.lock
+bun install
 ```
 
 ### Neovim config not loading
@@ -295,10 +295,10 @@ echo $TERM
 ### TypeScript
 
 ```bash
-npm run build      # Compile
-npm run start      # Run compiled code
-npm run dev        # Build and run
-npm run watch      # Watch for changes
+bun run build      # Compile
+bun run start      # Run compiled code
+bun run dev        # Build and run
+bun run watch      # Watch for changes
 ```
 
 ### Neovim
@@ -341,8 +341,8 @@ Alt+Arrow          # Navigate panes
 
 ## Ready to Start?
 
-1. ✅ Dependencies installed (`npm install`)
-2. ✅ TypeScript working (`npm run dev`)
+1. ✅ Dependencies installed (`bun install`)
+2. ✅ TypeScript working (`bun run dev`)
 3. ✅ Neovim config linked
 4. ✅ tmux config linked
 5. ✅ Opened this guide

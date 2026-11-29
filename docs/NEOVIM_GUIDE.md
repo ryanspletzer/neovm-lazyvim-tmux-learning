@@ -351,7 +351,7 @@ q           - Stop recording
 2. Change "Developer" to your name
 3. Add a new function
 4. Save with `:w`
-5. Build and run with `:!npm run dev`
+5. Build and run with `:!bun run dev`
 
 ## Tips for Learning
 
