@@ -143,3 +143,9 @@ not generic defaults.
 - `docs/TMUX_GUIDE.md` -- tmux reference
 - `docs/POWER_USER_GUIDE.md` -- power-user config walkthrough
 - `QUICKSTART.md` -- 5-minute setup walkthrough
+
+## House-rule exceptions
+
+- No `.vscode/extensions.json` (2026-11-29):
+  `.vscode/` is gitignored here,
+  because the repo exists to practise Neovim and tmux instead of VS Code.
