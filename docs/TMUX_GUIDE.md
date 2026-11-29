@@ -1,8 +1,10 @@
 # tmux Guide for Beginners
 
-tmux (terminal multiplexer) allows you to manage multiple terminal sessions from a single window. This guide will help you master tmux fundamentals.
+tmux (terminal multiplexer) allows you to manage multiple terminal sessions from a single window.
+This guide will help you master tmux fundamentals.
 
 ## Table of Contents
+
 - [What is tmux?](#what-is-tmux)
 - [Core Concepts](#core-concepts)
 - [Getting Started](#getting-started)
@@ -16,6 +18,7 @@ tmux (terminal multiplexer) allows you to manage multiple terminal sessions from
 ## What is tmux?
 
 tmux is a terminal multiplexer that lets you:
+
 - Run multiple programs in one terminal
 - Keep programs running when you disconnect
 - Split your terminal into multiple panes
@@ -23,6 +26,7 @@ tmux is a terminal multiplexer that lets you:
 - Share your terminal with others
 
 ### Why tmux?
+
 - **Persistence**: Sessions survive disconnections
 - **Organization**: One session per project
 - **Productivity**: Multiple panes and windows
@@ -31,20 +35,28 @@ tmux is a terminal multiplexer that lets you:
 
 ## Core Concepts
 
-### Sessions
+### Sessions Overview
+
 A session is a collection of windows. Think of it as a workspace for a project.
+
 - Example: One session for a web project, another for scripts
 
-### Windows
+### Windows Overview
+
 Windows are like tabs in a browser. Each window fills the entire terminal.
+
 - Example: One window for editing, another for running tests
 
-### Panes
+### Panes Overview
+
 Panes split a window into multiple sections, each running a different command.
+
 - Example: Left pane for Neovim, right pane for npm commands
 
 ### Prefix Key
+
 The prefix key is your gateway to tmux commands. In this configuration:
+
 - **Prefix**: `Ctrl+a`
 
 Press `Ctrl+a`, release, then press another key to execute commands.
@@ -52,6 +64,7 @@ Press `Ctrl+a`, release, then press another key to execute commands.
 ## Getting Started
 
 ### Starting tmux
+
 ```bash
 # Start a new session
 tmux
@@ -64,6 +77,7 @@ tmux new -s frontend-dev
 ```
 
 ### Detaching and Attaching
+
 ```bash
 # Detach from session (inside tmux)
 Ctrl+a then d
@@ -82,6 +96,7 @@ tmux kill-session -t myproject
 ```
 
 ### First Steps
+
 1. Start tmux: `tmux new -s learning`
 2. Run a command: `echo "Hello tmux!"`
 3. Detach: Press `Ctrl+a` then `d`
@@ -93,6 +108,7 @@ tmux kill-session -t myproject
 Sessions are tmux's top-level organization unit.
 
 ### Session Commands
+
 ```bash
 # Create new session
 tmux new -s session-name
@@ -119,7 +135,9 @@ tmux kill-session -t session-name
 ```
 
 ### Session Naming Best Practices
+
 Use descriptive names for your sessions:
+
 ```bash
 tmux new -s frontend          # For frontend work
 tmux new -s api-server        # For backend API
@@ -132,7 +150,8 @@ tmux new -s learning-project  # For this project!
 Windows are like tabs - each fills the entire terminal.
 
 ### Window Commands
-```
+
+```text
 Ctrl+a then c      - Create new window
 Ctrl+a then ,      - Rename current window
 Ctrl+a then &      - Kill current window (with confirmation)
@@ -144,7 +163,8 @@ Ctrl+a then f      - Find window by name
 ```
 
 ### Window Navigation
-```
+
+```text
 Ctrl+a then 0      - Go to window 0
 Ctrl+a then 1      - Go to window 1
 Ctrl+a then 2      - Go to window 2
@@ -152,7 +172,9 @@ Ctrl+a then 2      - Go to window 2
 ```
 
 ### Practical Window Usage
+
 Example session layout:
+
 1. Window 0: "editor" - Running Neovim
 2. Window 1: "server" - Running npm run dev
 3. Window 2: "git" - For git commands
@@ -163,13 +185,15 @@ Example session layout:
 Panes split a window into multiple sections - the most powerful tmux feature!
 
 ### Creating Panes
-```
+
+```text
 Ctrl+a then |      - Split vertically (left|right)
 Ctrl+a then -      - Split horizontally (top-bottom)
 ```
 
 ### Navigating Panes
-```
+
+```text
 Ctrl+a then h      - Go to left pane
 Ctrl+a then j      - Go to bottom pane
 Ctrl+a then k      - Go to top pane
@@ -182,7 +206,8 @@ Alt+Down           - Go to bottom pane
 ```
 
 ### Resizing Panes
-```
+
+```text
 Ctrl+a then H      - Resize pane left
 Ctrl+a then J      - Resize pane down
 Ctrl+a then K      - Resize pane up
@@ -190,10 +215,12 @@ Ctrl+a then L      - Resize pane right
 ```
 
 Hold the last key to resize more:
+
 - `Ctrl+a then H H H H` - Resize left multiple times
 
 ### Pane Management
-```
+
+```text
 Ctrl+a then x      - Kill current pane
 Ctrl+a then z      - Zoom pane (toggle fullscreen)
 Ctrl+a then q      - Show pane numbers
@@ -206,29 +233,35 @@ Ctrl+a then Space  - Toggle pane layouts
 ### Common Pane Layouts
 
 #### Two Panes Side-by-Side
-```
+
+```text
 +----------+----------+
 |          |          |
 |  Editor  |  Server  |
 |          |          |
 +----------+----------+
 ```
+
 Create: `Ctrl+a then |`
 
 #### Three Panes
-```
+
+```text
 +----------+----------+
 |          |  Server  |
 |  Editor  +----------+
 |          |   Git    |
 +----------+----------+
 ```
+
 Create:
+
 1. `Ctrl+a then |` (split vertically)
 2. `Ctrl+a then -` (split right pane horizontally)
 
 #### Four Panes
-```
+
+```text
 +----------+----------+
 |          |          |
 |  Editor  |  Server  |
@@ -236,7 +269,9 @@ Create:
 |   Git    |  Tests   |
 +----------+----------+
 ```
+
 Create:
+
 1. `Ctrl+a then |` (split vertically)
 2. `Ctrl+a then -` (split left horizontally)
 3. `Ctrl+a then l` (go to right pane)
@@ -247,12 +282,14 @@ Create:
 Copy mode allows you to scroll through terminal output and copy text.
 
 ### Entering Copy Mode
-```
+
+```text
 Ctrl+a then [      - Enter copy mode
 ```
 
 ### Navigation in Copy Mode
-```
+
+```text
 h, j, k, l         - Move cursor
 w, b               - Move by word
 g, G               - Go to top/bottom
@@ -263,7 +300,8 @@ n                  - Next search result
 ```
 
 ### Copying Text (Vi Mode)
-```
+
+```text
 v                  - Start selection
 y                  - Copy selection
 Enter              - Copy selection and exit
@@ -271,12 +309,15 @@ Esc or q           - Exit copy mode
 ```
 
 ### Pasting
-```
+
+```text
 Ctrl+a then ]      - Paste copied text
 ```
 
 ### Scrolling
+
 The mouse is enabled in this configuration, so you can:
+
 - Scroll with mouse wheel
 - Click to switch panes
 - Drag to select and copy text
@@ -284,40 +325,50 @@ The mouse is enabled in this configuration, so you can:
 ## Configuration
 
 ### Config File Location
+
 The tmux configuration is in `.tmux.conf`
 
 ### Key Configuration Highlights
 
 #### Mouse Support (Enabled)
+
 ```bash
 set -g mouse on
 ```
+
 You can click and scroll with the mouse!
 
-#### Prefix Key
+#### Prefix Key Setting
+
 ```bash
 set -g prefix C-a      # Changed from default Ctrl+b
 ```
 
 #### Split Panes
+
 ```bash
 bind | split-window -h   # Vertical split
 bind - split-window -v   # Horizontal split
 ```
 
 #### Starting Index
+
 ```bash
 set -g base-index 1        # Windows start at 1, not 0
 ```
 
 ### Reloading Configuration
+
 After editing `.tmux.conf`:
-```
+
+```text
 Ctrl+a then r      - Reload configuration
 ```
 
 ### Customizing Your Config
+
 Edit `.tmux.conf` to customize:
+
 ```bash
 # Example customizations:
 
@@ -334,7 +385,8 @@ set -g prefix C-b
 ## Common Workflows
 
 ### Workflow 1: Web Development
-```
+
+```text
 Session: "webapp"
 
 Window 0: "editor"
@@ -355,6 +407,7 @@ Window 1: "dev"
 ```
 
 **Setup:**
+
 1. `tmux new -s webapp`
 2. Window 0: Run `nvim`
 3. `Ctrl+a then c` (new window)
@@ -364,7 +417,8 @@ Window 1: "dev"
 7. Configure as needed
 
 ### Workflow 2: This Learning Project
-```
+
+```text
 Session: "learning"
 
 +------------------+------------------+
@@ -376,6 +430,7 @@ Session: "learning"
 ```
 
 **Setup:**
+
 ```bash
 # Start session
 tmux new -s learning
@@ -394,6 +449,7 @@ npm run watch
 ```
 
 ### Workflow 3: SSH Remote Development
+
 ```bash
 # On remote server
 tmux new -s remote-dev
@@ -410,7 +466,8 @@ tmux attach -t remote-dev
 ## Quick Reference Cheat Sheet
 
 ### Essential Commands
-```
+
+```text
 tmux new -s name       Start new session
 tmux ls               List sessions
 tmux attach -t name   Attach to session
@@ -431,7 +488,8 @@ Ctrl+a then ?        Show all keybindings
 ```
 
 ### Most Used Keybindings
-```
+
+```text
 Prefix = Ctrl+a
 
 Sessions:
@@ -465,6 +523,7 @@ Other:
 ## Practice Exercises
 
 ### Exercise 1: Create Your First Session
+
 ```bash
 1. tmux new -s practice
 2. Observe the status bar at the bottom
@@ -474,6 +533,7 @@ Other:
 ```
 
 ### Exercise 2: Split Panes
+
 ```bash
 1. tmux new -s splits
 2. Ctrl+a then | (split vertically)
@@ -483,6 +543,7 @@ Other:
 ```
 
 ### Exercise 3: Multiple Windows
+
 ```bash
 1. tmux new -s windows
 2. Ctrl+a then c (new window)
@@ -493,6 +554,7 @@ Other:
 ```
 
 ### Exercise 4: Copy Mode
+
 ```bash
 1. Run: ls -la / (to get output)
 2. Ctrl+a then [ (enter copy mode)
@@ -502,6 +564,7 @@ Other:
 ```
 
 ### Exercise 5: Development Workflow
+
 ```bash
 1. tmux new -s devproject
 2. Ctrl+a then | (split)
@@ -513,14 +576,18 @@ Other:
 ## Tips and Tricks
 
 ### 1. Name Everything
+
 Always use descriptive names:
+
 ```bash
 tmux new -s project-name      # Not just 'tmux'
 Ctrl+a then , "descriptive"   # Rename windows
 ```
 
 ### 2. One Session Per Project
+
 Keep projects separate:
+
 ```bash
 tmux new -s frontend
 tmux new -s backend
@@ -528,20 +595,26 @@ tmux new -s scripts
 ```
 
 ### 3. Mouse Mode is Your Friend
+
 While learning, mouse mode helps you:
+
 - Click to switch panes
 - Scroll to view history
 - Select text to copy
 
 ### 4. Zoom When Needed
+
 `Ctrl+a then z` - Temporarily maximize a pane, zoom again to restore
 
 ### 5. Kill vs. Detach
+
 - **Detach** (`Ctrl+a then d`): Session keeps running
 - **Kill** (`Ctrl+a then x`): Terminates the pane/window
 
 ### 6. Copy Mode for Reading Logs
+
 Use copy mode to scroll through long outputs:
+
 ```bash
 npm run build    # Lots of output
 Ctrl+a then [    # Enter copy mode
@@ -549,7 +622,9 @@ Ctrl+a then [    # Enter copy mode
 ```
 
 ### 7. Status Bar Information
+
 Look at the bottom:
+
 - `[session-name]` - Current session
 - `0:window-name` - Window index and name
 - `*` - Active window
@@ -557,18 +632,22 @@ Look at the bottom:
 ## Troubleshooting
 
 ### Problem: Prefix Not Working
+
 - Make sure you press and release `Ctrl+a`, then press the next key
 - Check if another program is intercepting the key
 
 ### Problem: Can't See Mouse Cursor
+
 - Mouse mode is on, try clicking
 - Or navigate with keyboard: `Ctrl+a then arrow`
 
 ### Problem: Weird Colors in Neovim
+
 - Ensure 256 color support: `set -g default-terminal "screen-256color"`
 - This is already configured in `.tmux.conf`
 
 ### Problem: Lost Session
+
 ```bash
 # List all sessions
 tmux ls
@@ -578,6 +657,7 @@ tmux attach -t session-name
 ```
 
 ### Problem: Pane Too Small
+
 ```bash
 # Resize panes
 Ctrl+a then H/J/K/L
@@ -589,6 +669,7 @@ Ctrl+a then Space
 ## Next Steps
 
 Once comfortable with tmux:
+
 1. Explore tmux plugins (TPM - tmux Plugin Manager)
 2. Learn about tmux scripting
 3. Create custom layouts

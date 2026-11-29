@@ -3,6 +3,7 @@
 Welcome to your Neovim learning journey! This guide will help you master the basics and become productive with Neovim.
 
 ## Table of Contents
+
 - [What is Neovim?](#what-is-neovim)
 - [Understanding Modes](#understanding-modes)
 - [Basic Navigation](#basic-navigation)
@@ -15,9 +16,12 @@ Welcome to your Neovim learning journey! This guide will help you master the bas
 
 ## What is Neovim?
 
-Neovim is a modern, extensible text editor based on Vim. It's designed for efficiency, allowing you to edit text without using a mouse. The learning curve is steep, but the productivity gains are worth it!
+Neovim is a modern, extensible text editor based on Vim.
+It's designed for efficiency, allowing you to edit text without using a mouse.
+The learning curve is steep, but the productivity gains are worth it!
 
 ### Why Neovim?
+
 - **Speed**: Edit at the speed of thought once you master it
 - **Keyboard-centric**: No need to reach for the mouse
 - **Extensible**: Powerful plugin ecosystem
@@ -29,24 +33,28 @@ Neovim is a modern, extensible text editor based on Vim. It's designed for effic
 Neovim has different modes for different tasks. This is one of its most important concepts!
 
 ### Normal Mode
+
 - **Purpose**: Navigate and execute commands
 - **How to enter**: Press `Esc` from any other mode
 - **What you can do**: Move cursor, delete, copy, paste, etc.
 - **Default mode**: Neovim starts in Normal mode
 
 ### Insert Mode
+
 - **Purpose**: Type and insert text
 - **How to enter**: Press `i`, `a`, `o`, or other insert commands
 - **What you can do**: Type text like a normal editor
 - **How to exit**: Press `Esc` to return to Normal mode
 
-### Visual Mode
+### Visual Mode Overview
+
 - **Purpose**: Select text
 - **How to enter**: Press `v` (character), `V` (line), or `Ctrl+v` (block)
 - **What you can do**: Select text to copy, delete, or modify
 - **How to exit**: Press `Esc`
 
 ### Command Mode
+
 - **Purpose**: Execute commands
 - **How to enter**: Press `:` from Normal mode
 - **What you can do**: Save, quit, search, replace, etc.
@@ -57,7 +65,8 @@ Neovim has different modes for different tasks. This is one of its most importan
 ### Moving the Cursor (Normal Mode)
 
 #### Basic Movement
-```
+
+```text
 h - Move left
 j - Move down
 k - Move up
@@ -67,7 +76,8 @@ l - Move right
 **Mnemonic**: Think of `j` looking like a down arrow!
 
 #### Word Movement
-```
+
+```text
 w  - Jump to start of next word
 b  - Jump to start of previous word
 e  - Jump to end of word
@@ -76,7 +86,8 @@ B  - Jump to start of previous WORD
 ```
 
 #### Line Movement
-```
+
+```text
 0  - Jump to start of line
 ^  - Jump to first non-blank character
 $  - Jump to end of line
@@ -84,7 +95,8 @@ g_ - Jump to last non-blank character
 ```
 
 #### Screen Movement
-```
+
+```text
 H  - Jump to top of screen
 M  - Jump to middle of screen
 L  - Jump to bottom of screen
@@ -94,7 +106,8 @@ G  - Jump to last line of file
 ```
 
 #### Scrolling
-```
+
+```text
 Ctrl+u - Scroll up half page
 Ctrl+d - Scroll down half page
 Ctrl+b - Scroll up full page
@@ -105,7 +118,8 @@ zz     - Center screen on cursor
 ## Editing Text
 
 ### Entering Insert Mode
-```
+
+```text
 i  - Insert before cursor
 a  - Insert after cursor
 I  - Insert at beginning of line
@@ -115,7 +129,8 @@ O  - Open new line above and insert
 ```
 
 ### Deleting Text (Normal Mode)
-```
+
+```text
 x   - Delete character under cursor
 X   - Delete character before cursor
 dd  - Delete entire line
@@ -126,7 +141,8 @@ D   - Delete to end of line (same as d$)
 ```
 
 ### Changing Text (Normal Mode)
-```
+
+```text
 r   - Replace single character
 R   - Enter replace mode
 cw  - Change word (delete and enter insert mode)
@@ -138,7 +154,8 @@ S   - Substitute line (delete line and insert)
 ```
 
 ### Copying and Pasting
-```
+
+```text
 yy  - Yank (copy) line
 yw  - Yank word
 y$  - Yank to end of line
@@ -147,7 +164,8 @@ P   - Paste before cursor
 ```
 
 ### Undo and Redo
-```
+
+```text
 u       - Undo
 Ctrl+r  - Redo
 ```
@@ -155,14 +173,16 @@ Ctrl+r  - Redo
 ## Working with Files
 
 ### Opening Files
-```
+
+```text
 :e filename     - Edit a file
 :e .            - Open file explorer
 :find filename  - Find and open file
 ```
 
 ### Saving and Quitting
-```
+
+```text
 :w              - Save (write)
 :w filename     - Save as filename
 :wq or :x       - Save and quit
@@ -173,7 +193,8 @@ Ctrl+r  - Redo
 ```
 
 ### Buffers
-```
+
+```text
 :ls or :buffers - List all buffers
 :b N            - Go to buffer N
 :bn             - Next buffer
@@ -186,15 +207,18 @@ Ctrl+r  - Redo
 Visual mode allows you to select text before performing operations.
 
 ### Entering Visual Mode
-```
+
+```text
 v       - Character-wise visual mode
 V       - Line-wise visual mode
 Ctrl+v  - Block-wise visual mode
 ```
 
 ### Operations in Visual Mode
+
 After selecting text:
-```
+
+```text
 d or x  - Delete selection
 y       - Yank (copy) selection
 c       - Change selection (delete and enter insert mode)
@@ -208,7 +232,8 @@ U       - Make uppercase
 ## Search and Replace
 
 ### Searching
-```
+
+```text
 /pattern    - Search forward for pattern
 ?pattern    - Search backward for pattern
 n           - Go to next match
@@ -219,7 +244,8 @@ N           - Go to previous match
 ```
 
 ### Find and Replace
-```
+
+```text
 :s/old/new/         - Replace first occurrence in line
 :s/old/new/g        - Replace all occurrences in line
 :%s/old/new/g       - Replace all occurrences in file
@@ -230,13 +256,15 @@ N           - Go to previous match
 ## Essential Commands
 
 ### Repeating Commands
-```
+
+```text
 .   - Repeat last change
 @@  - Repeat last macro
 ```
 
 ### Jumping
-```
+
+```text
 %   - Jump to matching bracket/parenthesis
 ``  - Jump back to previous position
 Ctrl+o - Jump to older position
@@ -244,15 +272,18 @@ Ctrl+i - Jump to newer position
 ```
 
 ### Indentation
-```
+
+```text
 >>  - Indent line
 <<  - Unindent line
 ==  - Auto-indent line
 ```
 
 ### Text Objects
+
 Combine with operations (d, c, y, etc.):
-```
+
+```text
 iw  - Inner word
 aw  - A word (including space)
 is  - Inner sentence
@@ -268,13 +299,15 @@ at  - Around tag
 ```
 
 Examples:
+
 - `daw` - Delete a word
 - `ci"` - Change inside quotes
 - `yap` - Yank a paragraph
 - `di(` - Delete inside parentheses
 
 ### Macros
-```
+
+```text
 q{letter}   - Start recording macro into register {letter}
 q           - Stop recording
 @{letter}   - Execute macro from register {letter}
@@ -284,12 +317,14 @@ q           - Stop recording
 ## Practice Exercises
 
 ### Exercise 1: Basic Movement
+
 1. Open this file in Neovim: `nvim docs/NEOVIM_GUIDE.md`
 2. Practice moving with `h`, `j`, `k`, `l`
 3. Jump to the top with `gg`, to the bottom with `G`
 4. Try moving by words with `w` and `b`
 
 ### Exercise 2: Insert and Edit
+
 1. Press `o` to create a new line
 2. Type some text
 3. Press `Esc` to return to normal mode
@@ -297,6 +332,7 @@ q           - Stop recording
 5. Press `u` to undo
 
 ### Exercise 3: Visual Selection
+
 1. Press `v` to enter visual mode
 2. Move cursor to select text
 3. Press `y` to copy
@@ -304,11 +340,13 @@ q           - Stop recording
 5. Press `p` to paste
 
 ### Exercise 4: Search and Replace
+
 1. Type `/hello` and press Enter to search
 2. Press `n` to find next occurrence
 3. Try `:%s/old/new/g` to replace text
 
 ### Exercise 5: Edit Your TypeScript File
+
 1. Open `src/index.ts`
 2. Change "Developer" to your name
 3. Add a new function
@@ -328,7 +366,8 @@ q           - Stop recording
 ## Common Patterns
 
 ### Efficient Editing Patterns
-```
+
+```text
 ciw         - Change inner word
 diw         - Delete inner word
 yiw         - Yank inner word
@@ -339,7 +378,8 @@ dap         - Delete around paragraph
 ```
 
 ### Line Operations
-```
+
+```text
 dd          - Delete line
 yy          - Copy line
 cc          - Change line
@@ -349,7 +389,8 @@ cc          - Change line
 ```
 
 ### Quick Fixes
-```
+
+```text
 u           - Undo
 Ctrl+r      - Redo
 .           - Repeat last change
@@ -358,6 +399,7 @@ Ctrl+r      - Redo
 ## Next Steps
 
 Once you're comfortable with these basics:
+
 1. Learn about registers (`:help registers`)
 2. Explore marks (`:help mark`)
 3. Master text objects (`:help text-objects`)
