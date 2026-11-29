@@ -23,7 +23,6 @@
 # still diffable locally.
 uv.lock           linguist-generated=true
 bun.lock          linguist-generated=true
-bun.lock linguist-generated=true
 Gemfile.lock      linguist-generated=true
 bun.lockb         binary linguist-generated=true
 
