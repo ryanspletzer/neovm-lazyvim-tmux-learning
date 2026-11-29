@@ -4,12 +4,12 @@ A hands-on learning environment for mastering Neovim, LazyVim, and tmux with a T
 
 ## 📚 Table of Contents
 
-- [Quick Start](#quick-start)
-- [Project Structure](#project-structure)
-- [What's Included](#whats-included)
-- [Learning Resources](#learning-resources)
-- [Common Commands](#common-commands)
-- [Tips for Beginners](#tips-for-beginners)
+- [Quick Start](#-quick-start)
+- [Project Structure](#-project-structure)
+- [What's Included](#-whats-included)
+- [Learning Resources](#-learning-resources)
+- [Common Commands](#-common-commands)
+- [Tips for Beginners](#-tips-for-beginners)
 
 ## 🚀 Quick Start
 
@@ -23,17 +23,20 @@ A hands-on learning environment for mastering Neovim, LazyVim, and tmux with a T
 ### Installation
 
 1. **Clone the repository:**
+
    ```bash
    git clone <your-repo-url>
    cd neovm-lazyvim-tmux-learning
    ```
 
 2. **Install Node.js dependencies:**
+
    ```bash
    npm install
    ```
 
 3. **Set up LazyVim configuration:**
+
    ```bash
    # The .config/nvim directory contains LazyVim configuration
    # Symlink it to your Neovim config location (or copy it)
@@ -46,6 +49,7 @@ A hands-on learning environment for mastering Neovim, LazyVim, and tmux with a T
    ```
 
 4. **Set up tmux configuration:**
+
    ```bash
    # Symlink or copy the tmux config
    ln -s $(pwd)/.tmux.conf ~/.tmux.conf
@@ -55,13 +59,14 @@ A hands-on learning environment for mastering Neovim, LazyVim, and tmux with a T
    ```
 
 5. **Run the TypeScript hello world:**
+
    ```bash
    npm run dev
    ```
 
 ## 📁 Project Structure
 
-```
+```text
 .
 ├── .config/
 │   └── nvim/                 # LazyVim/Neovim configuration
@@ -89,12 +94,14 @@ A hands-on learning environment for mastering Neovim, LazyVim, and tmux with a T
 ## 🎯 What's Included
 
 ### TypeScript Project
+
 - ✅ Basic TypeScript hello world application
 - ✅ Configured build and run scripts
 - ✅ TypeScript compiler configuration
 - ✅ Example code with interfaces and functions
 
 ### LazyVim Configuration
+
 - ✅ Modern Neovim setup with LazyVim
 - ✅ TypeScript/JavaScript language support
 - ✅ LSP (Language Server Protocol) configuration
@@ -103,6 +110,7 @@ A hands-on learning environment for mastering Neovim, LazyVim, and tmux with a T
 - ✅ Auto-completion and formatting
 
 ### tmux Configuration
+
 - ✅ Beginner-friendly prefix key (Ctrl+a)
 - ✅ Mouse support enabled
 - ✅ Intuitive pane splitting (| and -)
@@ -113,14 +121,18 @@ A hands-on learning environment for mastering Neovim, LazyVim, and tmux with a T
 ## 📖 Learning Resources
 
 ### Neovim Basics
+
 Check out the [Neovim Guide](docs/NEOVIM_GUIDE.md) for:
+
 - Essential Neovim commands
 - Navigation and editing
 - Modes (Normal, Insert, Visual, Command)
 - Working with files and buffers
 
 ### LazyVim Features
+
 Check out the [LazyVim Guide](docs/LAZYVIM_GUIDE.md) for:
+
 - Plugin management with Lazy.nvim
 - Using the file explorer
 - Finding files and text
@@ -128,7 +140,9 @@ Check out the [LazyVim Guide](docs/LAZYVIM_GUIDE.md) for:
 - Code completion and snippets
 
 ### tmux Essentials
+
 Check out the [tmux Guide](docs/TMUX_GUIDE.md) for:
+
 - Creating and managing sessions
 - Splitting panes and windows
 - Navigation between panes
@@ -191,6 +205,7 @@ tmux kill-session -t mysession
 ### Key Bindings Quick Reference
 
 #### Neovim (inside Neovim)
+
 - `Space` - Leader key for most commands
 - `:q` - Quit
 - `:w` - Save file
@@ -200,6 +215,7 @@ tmux kill-session -t mysession
 - `Space + /` - Search in file
 
 #### tmux (prefix is Ctrl+a)
+
 - `Ctrl+a` then `|` - Split pane vertically
 - `Ctrl+a` then `-` - Split pane horizontally
 - `Ctrl+a` then arrow keys - Navigate panes
@@ -210,6 +226,7 @@ tmux kill-session -t mysession
 ## 💡 Tips for Beginners
 
 ### Getting Started with Neovim
+
 1. **Start with vimtutor:** Run `nvimtutor` in your terminal for an interactive tutorial
 2. **Learn modes:** Understanding Normal, Insert, and Visual modes is crucial
 3. **Master basic movement:** h, j, k, l for left, down, up, right
@@ -217,6 +234,7 @@ tmux kill-session -t mysession
 5. **Don't try to learn everything:** Focus on one feature at a time
 
 ### Getting Started with tmux
+
 1. **Remember the prefix:** Ctrl+a is your gateway to tmux commands
 2. **Start simple:** Begin with just splitting panes
 3. **Use mouse mode:** It's enabled by default to help you learn
@@ -224,6 +242,7 @@ tmux kill-session -t mysession
 5. **Experiment safely:** tmux sessions persist, so you can always detach and come back
 
 ### Workflow Tips
+
 1. **Use tmux for project organization:** One session per project
 2. **Split your workspace:**
    - Left pane: Neovim for editing
@@ -236,6 +255,7 @@ tmux kill-session -t mysession
 ## 🎓 Learning Path
 
 ### Week 1: Neovim Basics
+
 - [ ] Complete vimtutor
 - [ ] Practice basic navigation (h, j, k, l, w, b)
 - [ ] Learn insert mode (i, a, o)
@@ -243,6 +263,7 @@ tmux kill-session -t mysession
 - [ ] Edit the TypeScript file using basic commands
 
 ### Week 2: LazyVim Features
+
 - [ ] Explore file navigation (Space + f + f)
 - [ ] Use fuzzy finding (Space + /)
 - [ ] Try LSP features (gd for go to definition)
@@ -250,6 +271,7 @@ tmux kill-session -t mysession
 - [ ] Learn about plugins (Space + l)
 
 ### Week 3: tmux Fundamentals
+
 - [ ] Create and name sessions
 - [ ] Practice splitting panes
 - [ ] Navigate between panes
@@ -257,6 +279,7 @@ tmux kill-session -t mysession
 - [ ] Learn to detach and reattach
 
 ### Week 4: Integration
+
 - [ ] Set up a complete development workflow
 - [ ] Customize your configuration
 - [ ] Explore additional plugins
@@ -266,22 +289,26 @@ tmux kill-session -t mysession
 ## 🔗 External Resources
 
 ### Official Documentation
+
 - [Neovim Documentation](https://neovim.io/doc/)
 - [LazyVim Documentation](https://www.lazyvim.org/)
 - [tmux Manual](https://man.openbsd.org/tmux.1)
 
 ### Video Tutorials
+
 - [ThePrimeagen - Vim Movements](https://www.youtube.com/watch?v=H3o4l4GVLW0)
 - [Josean Martinez - Neovim Setup](https://www.youtube.com/watch?v=vdn_pKJUda8)
 - [Dreams of Code - tmux Guide](https://www.youtube.com/watch?v=DzNmUNvnB04)
 
 ### Interactive Learning
+
 - [Vim Adventures](https://vim-adventures.com/) - Game to learn Vim
 - [OpenVim Tutorial](https://www.openvim.com/) - Interactive tutorial
 
 ## 🤝 Contributing
 
 Feel free to customize this project for your learning needs! Add your own:
+
 - Code examples
 - Plugin configurations
 - Custom keybindings
@@ -293,4 +320,5 @@ MIT
 
 ---
 
-**Happy Learning!** Remember: Everyone starts as a beginner. Take your time, practice regularly, and don't get discouraged. You've got this! 🚀
+**Happy Learning!** Remember: Everyone starts as a beginner.
+Take your time, practice regularly, and don't get discouraged. You've got this! 🚀
