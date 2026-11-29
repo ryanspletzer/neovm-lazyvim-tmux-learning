@@ -24,10 +24,10 @@ function displayGreeting(greeting: Greeting): void {
   console.log("=".repeat(50));
   console.log("\nWelcome to your Neovim + LazyVim + tmux learning environment!");
   console.log("\nTry these commands:");
-  console.log("  - npm run build  : Compile TypeScript");
-  console.log("  - npm run start  : Run the compiled code");
-  console.log("  - npm run dev    : Build and run");
-  console.log("  - npm run watch  : Watch for changes");
+  console.log("  - bun run build  : Compile TypeScript");
+  console.log("  - bun run start  : Run the compiled code");
+  console.log("  - bun run dev    : Build and run");
+  console.log("  - bun run watch  : Watch for changes");
 }
 
 function main(): void {

@@ -51,7 +51,7 @@ Windows are like tabs in a browser. Each window fills the entire terminal.
 
 Panes split a window into multiple sections, each running a different command.
 
-- Example: Left pane for Neovim, right pane for npm commands
+- Example: Left pane for Neovim, right pane for bun commands
 
 ### Prefix Key
 
@@ -176,7 +176,7 @@ Ctrl+a then 2      - Go to window 2
 Example session layout:
 
 1. Window 0: "editor" - Running Neovim
-2. Window 1: "server" - Running npm run dev
+2. Window 1: "server" - Running bun run dev
 3. Window 2: "git" - For git commands
 4. Window 3: "test" - Running tests
 
@@ -399,7 +399,7 @@ Window 0: "editor"
 
 Window 1: "dev"
 +----------+-------------+
-| npm run  |   Browser   |
+| bun run  |   Browser   |
 |   dev    |   output    |
 +----------+-------------+
 | git      |   tests     |
@@ -412,7 +412,7 @@ Window 1: "dev"
 2. Window 0: Run `nvim`
 3. `Ctrl+a then c` (new window)
 4. `Ctrl+a then |` (split vertically)
-5. Left: `npm run dev`
+5. Left: `bun run dev`
 6. `Ctrl+a then l` then `Ctrl+a then -` (split right pane)
 7. Configure as needed
 
@@ -423,7 +423,7 @@ Session: "learning"
 
 +------------------+------------------+
 |                  |                  |
-|   Neovim         |  npm run dev    |
+|   Neovim         |  bun run dev    |
 |   src/index.ts   |  (watch mode)   |
 |                  |                  |
 +------------------+------------------+
@@ -443,7 +443,7 @@ nvim src/index.ts
 
 # Right pane: Run watch mode
 Ctrl+a then l
-npm run watch
+bun run watch
 
 # Now edit on left, see changes on right!
 ```
@@ -569,7 +569,7 @@ Other:
 1. tmux new -s devproject
 2. Ctrl+a then | (split)
 3. Left pane: nvim src/index.ts
-4. Right pane: npm run watch
+4. Right pane: bun run watch
 5. Edit code, see changes immediately!
 ```
 
@@ -616,7 +616,7 @@ While learning, mouse mode helps you:
 Use copy mode to scroll through long outputs:
 
 ```bash
-npm run build    # Lots of output
+bun run build    # Lots of output
 Ctrl+a then [    # Enter copy mode
 # Now scroll and search freely
 ```

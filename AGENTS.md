@@ -109,9 +109,9 @@ not generic defaults.
 ### TypeScript Project
 
 - Entry point: `src/index.ts`
-- Build: `npm run build`
-- Run: `npm run dev`
-- Watch: `npm run watch`
+- Build: `bun run build`
+- Run: `bun run dev`
+- Watch: `bun run watch`
 - Uses stock `tsconfig.json`, outputs to `dist/`
 
 ## Important Behaviors

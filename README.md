@@ -16,6 +16,7 @@ A hands-on learning environment for mastering Neovim, LazyVim, and tmux with a T
 ### Prerequisites
 
 - [Node.js](https://nodejs.org/) (v18 or later)
+- [Bun](https://bun.sh/) (v1.2 or later)
 - [Neovim](https://neovim.io/) (v0.9.0 or later)
 - [tmux](https://github.com/tmux/tmux) (v3.0 or later)
 - Git
@@ -29,10 +30,10 @@ A hands-on learning environment for mastering Neovim, LazyVim, and tmux with a T
    cd neovm-lazyvim-tmux-learning
    ```
 
-2. **Install Node.js dependencies:**
+2. **Install dependencies:**
 
    ```bash
-   npm install
+   bun install
    ```
 
 3. **Set up LazyVim configuration:**
@@ -61,7 +62,7 @@ A hands-on learning environment for mastering Neovim, LazyVim, and tmux with a T
 5. **Run the TypeScript hello world:**
 
    ```bash
-   npm run dev
+   bun run dev
    ```
 
 ## 📁 Project Structure
@@ -155,19 +156,19 @@ Check out the [tmux Guide](docs/TMUX_GUIDE.md) for:
 
 ```bash
 # Install dependencies
-npm install
+bun install
 
 # Build TypeScript
-npm run build
+bun run build
 
 # Run the application
-npm run start
+bun run start
 
 # Build and run in one command
-npm run dev
+bun run dev
 
 # Watch for changes (auto-rebuild)
-npm run watch
+bun run watch
 ```
 
 ### Neovim Commands (from terminal)
