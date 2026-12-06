@@ -315,6 +315,12 @@ Feel free to customize this project for your learning needs! Add your own:
 - Custom keybindings
 - Documentation improvements
 
+Make those changes in your own fork.
+This repository is public for reference only.
+It does not accept outside issues or pull requests;
+a workflow closes them automatically.
+Feel free to fork it.
+
 ## 📝 License
 
 MIT
