@@ -1,5 +1,7 @@
 # Neovim, LazyVim & tmux Learning Project
 
+[![CI](https://github.com/ryanspletzer/neovm-lazyvim-tmux-learning/actions/workflows/ci.yml/badge.svg)](https://github.com/ryanspletzer/neovm-lazyvim-tmux-learning/actions/workflows/ci.yml)
+
 A hands-on learning environment for mastering Neovim, LazyVim, and tmux with a TypeScript hello world project.
 
 ## 📚 Table of Contents
