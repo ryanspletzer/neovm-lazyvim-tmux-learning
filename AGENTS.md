@@ -114,6 +114,18 @@ not generic defaults.
 - Watch: `bun run watch`
 - Uses stock `tsconfig.json`, outputs to `dist/`
 
+## Checks
+
+CI (`.github/workflows/ci.yml`) runs markdownlint, actionlint, zizmor, typos,
+a betterleaks scan of the git history, and the TypeScript build.
+Run zizmor, typos, and betterleaks locally with:
+
+```bash
+uvx --exclude-newer "3 days" zizmor@1.33.1 .github/   # workflow audit (.github/zizmor.yml)
+uvx --exclude-newer "3 days" typos@1.53.0             # spelling (.typos.toml)
+uvx --exclude-newer "3 days" --from betterleaks-cli@2.0.3 betterleaks git . --redact --no-banner
+```
+
 ## Important Behaviors
 
 - **Files auto-reload** when Claude Code (or any external tool) edits them.
